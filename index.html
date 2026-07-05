@@ -1,0 +1,133 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Shubhra Wadekar - Computer Science Engineering Student</title>
+    <link rel="stylesheet" href="css/style.css">
+    <script src="js/main.js" defer></script>
+</head>
+<body>
+    <!--The navigation bar-->
+    <header>
+         <button  class="menu-toggle" aria-label="Toggle navigation menu" aria-expanded="false">
+            
+            <span class="bar"></span>
+            <span class="bar"></span>
+            <span class="bar"></span>
+
+        </button>
+        <nav>
+            <ul>
+                <li>
+                    <a href="#hero">Home</a>
+                </li>
+                <li>
+                    <a href="#About Me">About</a>
+                </li>
+                <li>
+                    <a href="#Projects">Projects</a>
+                </li>
+                <li>
+                    <a href="#contact">Contact</a>
+                </li>
+            </ul>
+        </nav>
+       
+         <div class="theme-switcher">
+            <!-- 
+                The <label> provides an accessible name for the control and makes the entire
+                visual switch clickable. The 'for' attribute links it to the input's 'id'.
+            -->
+            <label for="theme-toggle" class="switch-label">
+                <!-- We will visually hide the checkbox but keep it for functionality and accessibility. -->
+                <input type="checkbox" id="theme-toggle" class="switch-checkbox">
+                <!-- This span will be styled with CSS to look like the track and thumb of a slider. -->
+                <span class="slider"></span>
+            </label>
+        </div>
+    </header>
+    <!--Hero Section-->
+    <section id="hero">
+       <div class="container">
+            <!--  name, title, and introduction will go inside this container. -->
+              <h1>Shubhra Wadekar</h1>
+              <p class="hero-subtitle">CSE student & Aspiring Software developer</p>
+              <p>I have keen interest in Software Development.My expertise is in Java Programming.I am also passionate about web development.</p>
+        </div>
+    </section>
+
+    <section id="About Me">
+        <div class="container">
+             <h2>About Me</h2>
+            <div class="about-content">
+            
+            <div class="about-image">
+               
+                <img src="images/profile-picture.png" alt="A professional headshot of Shubhra">
+            </div>
+        
+       <div class="about-text">
+        <p>I am a first-year Computer Engineering student at Cummins College of Engineering, Pune, with a strong interest in software development and artificial intelligence. I have gained hands-on practice in web development using HTML and CSS, focusing on layouts, typography & color schemes. Alongside this, I have explored Java programming, where I practiced DSA, Object oriented programming and debugging.</p>
+        <p>With a strong interest in mathematics and logical thinking, I enjoy strengthening my technical skills and look forward to contributing to projects that align with my passion for technology, software, and AI.</p>
+        </div>
+        </div>
+        </div>
+    </section>
+    
+
+    <section id="Projects">
+       <div class="container">
+           <h2>My Projects</h2>
+           <div class="projects-container">
+                <!-- Individual project cards will be added here -->
+              
+            </div>
+        </div>
+    </section>
+
+     <section id="contact">
+        <div class="container">
+            <h2>Contact Me</h2>
+            <p>I'm always open to discussing new projects or opportunities. Feel free to reach out!</p>
+             <form action="https://formspree.io/f/mlgyabeg" method="post" id="contact-form">
+                <label for="name">Name</label> 
+                
+                <input type="text" id="name" name="user_name" placeholder="Your Name" required>
+
+                <label for="email">Email</label>
+                
+                <input type="email" id="email" name="user_email" placeholder="Your Email" required>
+
+                <label for="message">Message</label>
+               
+                <textarea id="message" name="user_message" rows="5" placeholder="Your Message" required></textarea>
+
+                <div id="form-status"></div>
+                
+                <button type="submit">Send Message</button>
+             </form>
+
+        </div>
+    </section>
+
+     <footer>
+        <!-- We re-use the .container class one last time for layout consistency. -->
+        <div class="container">
+            <!-- 
+                A paragraph for the copyright notice.
+                &copy; is the HTML entity for the © symbol.
+            -->
+            <p>&copy; 2026 Shubhra Wadekar. All Rights Reserved.</p>
+            
+            <!-- A list of social media links, structured similarly to our main navigation. -->
+            <ul>
+               
+                <li><a href="#" target="_blank">GitHub</a></li>
+                <li><a href="#" target="_blank">LinkedIn</a></li>
+                <li><a href="#" target="_blank">Twitter</a></li>
+            </ul>
+        </div>
+    </footer>
+</body>
+</html>
